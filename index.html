@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZenGarden - Japanese Zen Garden Puzzle Game</title>
+  <style>
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; background:#1A2D2E; color:#E8D5A3; line-height:1.7; }
+    main { width:min(880px, calc(100% - 32px)); margin:0 auto; padding:56px 0; }
+    h1 { font-size:42px; line-height:1.1; margin:0 0 10px; color:#E8D5A3; }
+    h2 { margin-top:34px; color:#D4A843; }
+    p, li { color:#B8C4A0; }
+    .card { background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12); border-radius:22px; padding:22px; margin:18px 0; }
+    a { color:#D4A843; }
+    .tag { display:inline-block; background:rgba(212,168,67,.2); border:1px solid rgba(212,168,67,.4); border-radius:12px; padding:4px 14px; font-size:13px; color:#D4A843; margin:4px 4px 4px 0; }
+    .screenshot { border-radius:16px; border:1px solid rgba(255,255,255,.1); max-width:100%; display:block; margin:12px auto; }
+    .screenshots-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:24px 0; }
+    .info-table { width:100%; border-collapse:collapse; margin:16px 0; }
+    .info-table td { padding:8px 12px; border-bottom:1px solid rgba(255,255,255,.08); }
+    .info-table td:first-child { color:#D4A843; font-weight:600; width:35%; }
+    .hero-screenshot { width:100%; border-radius:22px; margin-bottom:24px; }
+    .features-list { list-style:none; padding:0; }
+    .features-list li { padding:10px 0; border-bottom:1px solid rgba(255,255,255,.06); display:flex; align-items:flex-start; gap:12px; }
+    .features-list li::before { content:"◆"; color:#D4A843; flex-shrink:0; margin-top:2px; }
+    .cta { display:inline-block; background:#C43C3C; color:white; padding:14px 32px; border-radius:12px; text-decoration:none; font-weight:700; font-size:16px; margin-top:8px; }
+    .cta:hover { background:#A33232; }
+    .stars { color:#D4A843; font-size:20px; letter-spacing:4px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>ZenGarden</h1>
+  <p style="font-size:20px; color:#D4A843; margin-top:4px;">枯山水禅苑 &middot; Karesansui Zen Garden Puzzle</p>
+  <p class="stars">&#9733;&#9733;&#9733;</p>
+  <p style="margin-top:8px;">Draw rake patterns on a Japanese zen sand garden. Place stones that emit invisible energy fields. Align the flows to achieve harmony.</p>
+
+  <div class="screenshots-grid">
+    <img class="screenshot" src="screenshots_1284x2778/screenshot_main_menu.png" alt="ZenGarden Main Menu">
+    <img class="screenshot" src="screenshots_1284x2778/screenshot_gameplay.png" alt="ZenGarden Gameplay - Drawing rake patterns">
+    <img class="screenshot" src="screenshots_1284x2778/screenshot_level_select.png" alt="ZenGarden Level Select">
+    <img class="screenshot" src="screenshots_1284x2778/screenshot_harmony.png" alt="ZenGarden - Harmony achieved">
+  </div>
+
+  <h2>How to Play</h2>
+  <div class="card">
+    <p>ZenGarden combines the meditative art of Japanese karesansui (dry landscape) garden maintenance with strategic puzzle-solving. Each level presents a sand garden with stone formations that emit invisible energy fields.</p>
+    <ul style="margin:12px 0 0; padding-left:20px;">
+      <li><strong>Draw rake lines</strong> — touch and drag on the sand to draw concentric circles (円紋), straight parallel lines (直線), or wave patterns (波紋)</li>
+      <li><strong>Three stone types</strong> — round stones radiate energy omnidirectionally; vertical stones channel energy in one direction; flat stones block and deflect energy flows</li>
+      <li><strong>Achieve harmony</strong> — align your rake patterns with stone energy fields to create golden "Harmony" flashes and clear each level</li>
+      <li><strong>Breath economy</strong> — each rake stroke costs 1-3 breath points; manage your breath wisely</li>
+      <li><strong>Harden lines</strong> — long-press to harden lines against wind disturbance (Phase 3+)</li>
+    </ul>
+  </div>
+
+  <h2>Features</h2>
+  <ul class="features-list">
+    <li><strong>50 handcrafted levels</strong> across 5 phases: Circle Basics, Line Patterns, Wind & Waves, Koan Wisdom, and Enlightenment</li>
+    <li><strong>3 rake types</strong>: concentric circles (同心円), parallel lines (直線), and wave patterns (波紋) — each with distinct costs and visual effects</li>
+    <li><strong>3 stone geometries</strong>: round stones (円石), vertical channeling stones (立石), and flat blocking stones (平石)</li>
+    <li><strong>Wind disturbance system</strong> (Phase 3+): periodic gusts displace unhardened lines — creating real-time pressure without a countdown timer</li>
+    <li><strong>Zen Koan levels</strong> (Phase 4): interpret ancient Zen riddles visually — "一滴水" becomes concentric micro-circles, "百花撩乱" becomes radiating wave patterns</li>
+    <li><strong>Harmony scoring</strong>: 3-star perfect harmony requires zero disturbances and all lines hardened; lower stars for partial harmony</li>
+    <li><strong>Zen Points (ZP)</strong>: earn 5-20 ZP per level for a skill upgrade tree — breath capacity, faster hardening, energy preview</li>
+    <li><strong>Breath regeneration</strong>: 1 point per 30 seconds globally — encourages short, focused sessions</li>
+    <li><strong>No ads, no IAP in v1</strong>: all 50 levels accessible for free</li>
+    <li><strong>100% offline</strong>: no network required; progress saved locally</li>
+  </ul>
+
+  <h2>50 Levels</h2>
+  <div class="card">
+    <ul style="padding-left:20px; margin:0;">
+      <li><strong>Phase 1 (L01-L10)</strong> — Circle Mastery: learn concentric circle rake patterns around round stones. Breath cost scales with ring count.</li>
+      <li><strong>Phase 2 (L11-L20)</strong> — Line & Stone: introduce straight lines, multi-stone energy networks, and vertical/flat stone types.</li>
+      <li><strong>Phase 3 (L21-L30)</strong> — Wind & Waves: wave rake patterns debut; periodic wind gusts displace unhardened lines; learn to harden patterns quickly.</li>
+      <li><strong>Phase 4 (L31-L40)</strong> — Koan Wisdom: interpret Zen Buddhist koan phrases as visual patterns — poetic puzzles with loose matching rules.</li>
+      <li><strong>Phase 5 (L41-L50)</strong> — Enlightenment: all mechanics combined at maximum complexity; final challenge "究竟涅槃" requires all 3 stone types, all 3 rake types, and wind management.</li>
+    </ul>
+  </div>
+
+  <h2>Game Details</h2>
+  <table class="info-table">
+    <tr><td>Developer</td><td>Rosewood Studio</td></tr>
+    <tr><td>Bundle ID</td><td>com.rosewood.zengarden</td></tr>
+    <tr><td>Version</td><td>1.0</td></tr>
+    <tr><td>Platform</td><td>iOS 15.0+, iPhone portrait only</td></tr>
+    <tr><td>Engine</td><td>SpriteKit (Objective-C)</td></tr>
+    <tr><td>Size</td><td>&lt;80 MB</td></tr>
+    <tr><td>Levels</td><td>50 across 5 phases</td></tr>
+    <tr><td>Age Rating</td><td>4+ (all ages)</td></tr>
+    <tr><td>Network</td><td>Fully offline</td></tr>
+    <tr><td>Ads / IAP</td><td>None in v1.0</td></tr>
+    <tr><td>Languages</td><td>English, Chinese (Japanese UI strings)</td></tr>
+  </table>
+
+  <h2>Privacy</h2>
+  <div class="card">
+    <p>No personal information is collected. All game data is stored locally on your device. No ads, no analytics, no tracking, no third-party services.</p>
+    <p><a href="privacy.html">Read full Privacy Policy →</a></p>
+  </div>
+
+  <div style="text-align:center; margin-top:40px;">
+    <a class="cta" href="appstore-review-text.html">App Store Review Notes</a>
+  </div>
+</main>
+</body>
+</html>
